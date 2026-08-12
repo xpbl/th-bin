@@ -1,0 +1,104 @@
+{
+  "tracks": [
+    {
+      "name": "th07_01.wav",
+      "startOffset": 16,
+      "totalLength": 16545568
+    },
+    {
+      "name": "th07_02.wav",
+      "startOffset": 16545584,
+      "totalLength": 15499264
+    },
+    {
+      "name": "th07_03.wav",
+      "startOffset": 32044848,
+      "totalLength": 12287996
+    },
+    {
+      "name": "th07_04.wav",
+      "startOffset": 44332844,
+      "totalLength": 24640140
+    },
+    {
+      "name": "th07_05.wav",
+      "startOffset": 68972984,
+      "totalLength": 9926136
+    },
+    {
+      "name": "th07_06.wav",
+      "startOffset": 78899120,
+      "totalLength": 22018560
+    },
+    {
+      "name": "th07_07.wav",
+      "startOffset": 100917680,
+      "totalLength": 31686656
+    },
+    {
+      "name": "th07_08.wav",
+      "startOffset": 132604336,
+      "totalLength": 43193344
+    },
+    {
+      "name": "th07_09.wav",
+      "startOffset": 175797680,
+      "totalLength": 24899328
+    },
+    {
+      "name": "th07_10.wav",
+      "startOffset": 200697008,
+      "totalLength": 26254336
+    },
+    {
+      "name": "th07_11.wav",
+      "startOffset": 226951344,
+      "totalLength": 19758080
+    },
+    {
+      "name": "th07_12.wav",
+      "startOffset": 246709424,
+      "totalLength": 10138624
+    },
+    {
+      "name": "th07_13.wav",
+      "startOffset": 256848048,
+      "totalLength": 25412608
+    },
+    {
+      "name": "th07_13b.wav",
+      "startOffset": 282260656,
+      "totalLength": 16108800
+    },
+    {
+      "name": "th07_14.wav",
+      "startOffset": 298369456,
+      "totalLength": 11411712
+    },
+    {
+      "name": "th07_15.wav",
+      "startOffset": 309781168,
+      "totalLength": 17170432
+    },
+    {
+      "name": "th07_16.wav",
+      "startOffset": 326951600,
+      "totalLength": 25173760
+    },
+    {
+      "name": "th07_17.wav",
+      "startOffset": 352125360,
+      "totalLength": 37693568
+    },
+    {
+      "name": "th07_18.wav",
+      "startOffset": 389818928,
+      "totalLength": 25173760
+    },
+    {
+      "name": "th07_19.wav",
+      "startOffset": 414992688,
+      "totalLength": 29523968
+    }
+  ]
+}
