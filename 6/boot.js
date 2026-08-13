@@ -1,8 +1,22 @@
 // Emscripten module bootstrap
+
+// Substituted by the Makefile (REMOTE/REMOTE_BASE_URL) at copy time. Empty
+// string when REMOTE is not set, in which case Module.locateFile below is a
+// no-op and index.wasm/index.data load from next to index.html as usual.
+// The same value is read directly by src/web/WebBgm.cpp's EM_JS fetch for
+// lazily-loaded BGM tracks.
+var TH06_REMOTE_BASE_URL = "https://cdn.jsdelivr.net/gh/xpbl/th-bin/6";
+
 var th06Saves = { available: false, reason: "" };
 
 var Module = {
   canvas: document.getElementById("canvas"),
+
+  locateFile: TH06_REMOTE_BASE_URL
+    ? function (path) {
+        return TH06_REMOTE_BASE_URL + "/" + path;
+      }
+    : undefined,
 
   preRun: [
     function () {
